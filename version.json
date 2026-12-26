@@ -1,6 +1,6 @@
 {
-  "version": "1.0.1",
-  "title": "Två nya byar, egna uppdrag, egna raviner, film, pixelstil och ny fysik",
-  "zip": "app-paket/tinwhistle-1.0.1.zip",
-  "sha256": "4b2718644e0cba109b90f958c99f45a8ccb0cf63d3237c04d942e8a219608ff0"
+  "version": "1.0.2",
+  "title": "Game Center-stöd och tryggare filmdelning",
+  "zip": "app-paket/tinwhistle-1.0.2.zip",
+  "sha256": "1bd8a81aea30eeed4910eddb0d521159b4852aa99936ddb98f7cd4ee6f224f9b"
 }
