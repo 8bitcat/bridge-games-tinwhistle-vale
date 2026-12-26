@@ -1,1 +1,6 @@
-{ "version": "1.0.0", "title": "" }
+{
+  "version": "1.0.1",
+  "title": "Två nya byar, egna uppdrag, egna raviner, film, pixelstil och ny fysik",
+  "zip": "app-paket/tinwhistle-1.0.1.zip",
+  "sha256": "4b2718644e0cba109b90f958c99f45a8ccb0cf63d3237c04d942e8a219608ff0"
+}
